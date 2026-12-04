@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/1ydrsuk0bbs0z.css","style"]
+:HL["/_next/static/chunks/0cb9wd376b1f3.css","style"]
+:HL["/_next/static/chunks/2k2tf_r4mj1p6.css","style"]
+:HL["/_next/static/chunks/1z_mbvpkjhpd5.css","style"]
+:HL["/fonts/alens-inter-1.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/alens-han-3.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"c","k":"resources/cases/cooker","s":["platform"]},"h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(content)","h":48,"c":"$Q2"}]]
+0:{"b":"jQ-q_86eUsENuFBVG5S06","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
