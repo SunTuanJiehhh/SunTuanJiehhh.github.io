@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/1gkj7ig3guygu.css","style"]
+:HL["/_next/static/chunks/1g0z0sq-ln006.css","style"]
+:HL["/_next/static/chunks/2k2tf_r4mj1p6.css","style"]
+:HL["/_next/static/chunks/1z_mbvpkjhpd5.css","style"]
+:HL["/fonts/alens-inter-1.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/fonts/alens-han-3.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"c","k":"resources/cases/gun","s":["platform"]},"h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(content)","h":48,"c":"$Q2"}]]
+0:{"b":"0a6_MfCHhIsbZ15T6i_HO","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
